@@ -22,6 +22,7 @@ Am 10. Dezember 2026 stellt Kateryna Schöning, PI von **E-LAUTE**, das Forschun
 **Ort:** Studio Alte Musik, Seilerstätte 8, 1010 Wien
 
 Weitere Informationen: [Conversazioni: Kateryna Schöning – Das Projekt E-LAUTE](https://mdw.ac.at/altemusik/event/conversazioni-kateryna-schoening-das-projekt-e-laute/)
+
 ________________________________________________________________________________________
 ### E-LAUTE in einer Pressemitteilung der Universität Bayreuth
 
