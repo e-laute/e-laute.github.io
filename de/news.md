@@ -16,15 +16,12 @@ ________________________________________________________________________________
   
 ---
 ### E-LAUTE: Notat, Performanz und Pixel – Wie digital darf die historische Tabulatur sein?
-
-Am 10. Dezember 2026 präsentiert Kateryna Schöning, PI von E-LAUTE, das Projekt im Rahmen der Veranstaltungsreihe *Conversazioni* am Institut für Alte Musik der mdw.
-
-E-LAUTE widmet sich der Erstellung einer umfassenden Open-Access-Edition des deutschsprachigen Lautentabulatur-Corpus (1450–1600). Im Zentrum der Präsentation stehen die Schnittstellen zwischen historischer Aufführungspraxis, musikwissenschaftlicher und germanistischer Forschung sowie digitalen Editionstechnologien. Dabei werden aktuelle Herausforderungen und neue Perspektiven einer digitalen, zugleich historisch informierten Auseinandersetzung mit musikalischen Quellen diskutiert.
+Am 10. Dezember 2026 stellt Kateryna Schöning, PI von **E-LAUTE**, das Forschungsprojekt anlässlich des Beginns des zweiten Projektmoduls, im Rahmen der Veranstaltungsreihe *Conversazioni* am Institut für Alte Musik der mdw vor.
 
 **Termin:** 10. Dezember 2026, 19:00–21:00 Uhr  
 **Ort:** Studio Alte Musik, Seilerstätte 8, 1010 Wien
 
-Weitere Informationen: https://mdw.ac.at/altemusik/event/conversazioni-kateryna-schoening-das-projekt-e-laute/
+Weitere Informationen: [Conversazioni: Kateryna Schöning – Das Projekt E-LAUTE](https://mdw.ac.at/altemusik/event/conversazioni-kateryna-schoening-das-projekt-e-laute/)
 ________________________________________________________________________________________
 ### E-LAUTE in einer Pressemitteilung der Universität Bayreuth
 
