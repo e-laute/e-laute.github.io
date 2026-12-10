@@ -13,6 +13,16 @@ ________________________________________________________________________________
 - December 2025: release of [Hans Judenkünig, _Ain schone kunstliche underweisung_, Wien 1523](https://edition.onb.ac.at/fedora/objects/context:elaute-overview/methods/sdef:Context/get)
 - December 2025: release of [Hans Judenkünig, _Utilis et compendiaria introductio_, Wien [1523]](https://edition.onb.ac.at/fedora/objects/context:elaute-overview/methods/sdef:Context/get)
   
+---
+### E-LAUTE: Notation, Performance and Pixels – How Digital Can Historical Tablature Be?
+
+On 10 December 2026, Kateryna Schöning, PI of **E-LAUTE**, will present the research project on the occasion of the launch of its second project module, as part of the *Conversazioni* series at the Department of Early Music at mdw – University of Music and Performing Arts Vienna.
+
+**Date:** 10 December 2026, 7:00–9:00 pm  
+**Venue:** Studio Alte Musik, Seilerstätte 8, 1010 Vienna
+
+Further information: [Conversazioni: Kateryna Schöning – The E-LAUTE Project](https://mdw.ac.at/altemusik/event/conversazioni-kateryna-schoening-das-projekt-e-laute/)
+
 ________________________________________________________________________________________
 
 ### E-LAUTE featured in a press release by the University of Bayreuth
