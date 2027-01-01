@@ -3,18 +3,44 @@
 <body>
     <style>
   #cah .cahel-item {
+    position: relative;
     margin-bottom: 1.5rem;
+    overflow: hidden;
+    border-radius: 4px;
   }
   #cah .cahel-item img.img-thumbnail {
     width: 100%;
     height: auto;
-    aspect-ratio: 4 / 3;   /* alle Bilder gleich hoch – sehr ordentlich! */
-    object-fit: cover;     /* schneidet sauber zu, ohne zu verzerren */
-  }
-  #cah .cahel-item a {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    padding: 0;
+    border: none;
     display: block;
-    margin-top: 0.4rem;
+    transition: transform 0.3s ease;
+  }
+  /* Kleiner Zoom-Effekt beim Darüberfahren mit der Maus */
+  #cah .cahel-item:hover img.img-thumbnail {
+    transform: scale(1.03);
+  }
+  /* Die Unterschrift als halbtransparenter Streifen unten auf dem Bild */
+  #cah .cahel-item > a:last-of-type {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 0.65rem 0.8rem;
+    background: rgba(60, 28, 22, 0.78); /* dunkles Projekt-Braunrot, halbtransparent */
+    color: #ffffff !important;
+    font-size: 1rem;                    /* deutlich größer als vorher */
     font-weight: 500;
+    line-height: 1.3;
+    text-decoration: none;
+    display: block;
+  }
+  #cah .cahel-item > a:last-of-type:hover {
+    background: rgba(140, 67, 50, 0.92); /* etwas heller beim Hover */
+    color: #ffffff !important;
   }
 </style>
 <div class="container-fluid" id="cah">
