@@ -4,17 +4,19 @@ permalink: /
 lang: de
 ---
 
-### Die Laute im deutschsprachigen Raum 1450–1550
-### E-LAUTE II ist bewilligt worden! Wir starten am 1. Dezember 2026 und bedanken uns bei allen für die Unterstützung!
-### Ein Update für diese Website mit aktuellen Infos und Newsletter folgt in Kürze (voraussichtlich im Dezember 2026).  
+### E-LAUTE: Electronic Linked Annotated Unified Tablature Edition. Die Laute im deutschsprachigen Raum (1450–1580)
+#### Ein Open-Access-Wissensraum für Musikwissenschaft, Aufführungspraxis, Literaturwissenschaft und Musikinformatik 
 
-##### Unsere News sehen Sie [hier](https://e-laute.info/de/news/)
+###### [Zur Digitalen Edition →](https://edition.onb.ac.at/fedora/objects/context:elaute/methods/sdef:Context/get)
+###### [News & Releases →](https://e-laute.info/de/news/)
+###### [Publikationen & Outputs →](https://e-laute.info/de/aspects/)
 
-##### Publikationen zum Projekt ansehen [hier](https://e-laute.info/de/aspects/)
+E-LAUTE erstellt die erste umfassende, frei zugängliche digitale Edition und Wissensplattform für deutsche Lautentabulaturen des 15. und 16. Jahrhunderts – ein Repertoire, das über Mitteleuropa verstreut und in einer heute kaum noch gebräuchlichen Notation überliefert ist. Langfristig gehostet an der Österreichischen Nationalbibliothek (ÖNB) und eingebunden in den _RISM-Quellenkatalog_, verbindet das Projekt Musikwissenschaft, historische Aufführungspraxis, Literaturwissenschaft und Musikinformatik. Die Edition verknüpft hochauflösende Faksimiles, diplomatische und edierte Übertragungen (in Tabulatur und moderner Notation), Liedtexte sowie professionelle Lauteneinspielungen – und lädt über ein Annotationstool zur aktiven Mitwirkung und Diskussion ein.  
+**E-LAUTE II (2026–2029) ist gestartet!** Aufbauend auf Modul I (2023–2026) – in dem die Infrastruktur, konsistente Editionsrichtlinien, eine eigene Projektdatenbank sowie der erste internationale MEI-Standard für deutsche Lautentabulatur geschaffen wurden – erweitert unser trilaterales WEAVE-Projekt (FWF / DFG / SNF) das Korpus nun auf den Zeitraum 1550–1580. Neben der Weiterbearbeitung und Vollendung laufender Editionen aus Modul I erschließt Modul II zahlreiche Handschriften und Drucke (über 45 Quellen insgesamt) – darunter die umfangreiche Herwart-Sammlung, zentrale Lehrwerke des 16. Jahrhunderts (u.a. Virdung, Schlick, Agricola, Newsidler und Gerle). E-LAUTE II umfasst erstmals nicht nur das Solorepertoire, sondern auch Duos (darunter von Heckel und Wolf). Unsere technischen Möglichkeiten erlauben es uns außerdem, weitere Fragmente und frühe, nicht standardisierte Tabulaturschriften des 15. Jahrhunderts zu erfassen.
 
-Wir erstellen eine umfassende elektronische Edition von Lautentabulaturen (spezielle Notationen für Lauten) aus dem deutschsprachigen Raum zwischen 1450 und 1550. Das Corpus (2.000 Seiten) wurde in seiner Gesamtheit bisher nicht erschlossen und blieb daher sowohl für die Wissenschaft und professionelle Musiker als auch für den weiteren Kreis von Interessierten kaum zugänglich, wurde nicht entschlüsselt und konnte somit nur punktuell ausgewertet werden. Die Gründe dafür sind die heute nicht mehr verwendete Notation ("Deutsche Lautentabulatur"), die über ganz Mitteleuropa verstreuten Aufbewahrungsorte der Manuskripte und der Mangel an ausgearbeiteten, einheitlichen Forschungsmethoden.
+###### [Mehr über das Projekt →](/presentation)
 
-Unser Ziel ist, eine neuartige Form der Musikedition zu entwickeln: Eine "open knowledge platform", in der Musikwissenschaft, Musikpraxis, Musikinformatik und Literaturwissenschaft ineinandergreifen und herkömmliche Editionsmethoden in disziplinärer und interdisziplinärer Forschung vernetzen. Um eine umfassende moderne Gesamtedition zu gestalten, synchronisieren wir Computer-Hochtechnologie (Enkodierung, Verlinkung, Erkennung (OMR) und automatische Transkription) mit manueller Musiktranskription und musikalischer Aufführungspraxis. Aufnahmen der Lautenmusik betrachten wir als konzeptuellen Bestandteil der Edition. Alle Komponenten werden mit musikhistorischen und aufführungspraktischen Informationen versehen und verlinkt. Die Edition wird dauerhaft von der Österreichischen Nationalbibliothek gehostet und in RISM integriert. Unsere Nutzer werden co-edietieren können, denn wir entwickeln ein Annotationstool, das es ermöglicht, Kommentare, Beobachtungen und Interpretationen zu posten. [Mehr...](/presentation)
+
 
 
 
